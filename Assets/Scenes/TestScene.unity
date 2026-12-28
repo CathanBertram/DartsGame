@@ -490,8 +490,13 @@ MonoBehaviour:
   dartboardData:
     dartboardValues: 140000000100000012000000040000000d000000060000000a0000000f000000020000001100000003000000130000000700000010000000080000000b0000000e000000090000000c00000005000000i
     dartboardSegments:
-    - multiValue: 0
-      multiSize: 0
+    - multiValue: 2
+      multiSize: 0.099
+    - multiValue: 3
+      multiSize: 0.104
+    bullSize: 0.05
+    borderSize: 0.25
+    depth: 0.25
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
