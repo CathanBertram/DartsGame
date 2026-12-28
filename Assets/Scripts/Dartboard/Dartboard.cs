@@ -1,12 +1,13 @@
+using System;
 using UnityEngine;
 
 public class Dartboard : MonoBehaviour
 {
     [SerializeField] private MeshFilter meshFilter;
-    [SerializeField] private int[] dartboardSections = new int[] { 20, 1, 18, 4, 13, 6, 10, 15, 2, 17, 3, 19, 7, 16, 8, 11, 14, 9, 12, 5 };
+    [SerializeField] private DartboardData dartboardData;
     void Awake()
     {
-        SetMesh(MeshGenerator.GenerateDartboardMesh(dartboardSections.Length));
+        SetMesh(MeshGenerator.GenerateDartboardMesh(dartboardData));
     }
 
     private void SetMesh(Mesh mesh)

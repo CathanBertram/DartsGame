@@ -7,8 +7,9 @@ public static class MeshGenerator
     private const float dartboardSize = 3f;
     private const int dartboardResolution = 20;
 
-    public static Mesh GenerateDartboardMesh(int segmentCount)
+    public static Mesh GenerateDartboardMesh(DartboardData dartboardData)
     {
+        int segmentCount = dartboardData.SliceCount;
         segmentCount *= dartboardResolution;
         var dartboard = new Mesh();
         var vertices = new List<Vector3>();
